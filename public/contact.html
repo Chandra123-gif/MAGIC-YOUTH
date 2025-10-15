@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Magic Unit — Contact</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- HEADER -->
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/magic.png" alt="Magic Logo" class="h-12" />
+        <span class="font-semibold text-lg">Magic Unit</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center">
+        <a href="index.html" class="hover:text-indigo-600">Home</a>
+        <a href="about.html" class="hover:text-indigo-600">About</a>
+        <a href="mission.html" class="hover:text-indigo-600">Mission</a>
+        <a href="gallery.html" class="hover:text-indigo-600">Gallery</a>
+        <a href="events.html" class="hover:text-indigo-600">Events</a>
+        <a href="programs.html" class="hover:text-indigo-600">Programs</a>
+        <a href="contact.html" class="text-indigo-600 font-semibold">Contact</a>
+        <a href="JoinMagic.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Join</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-6xl mx-auto px-4 py-10">
+    <h1 class="text-3xl font-bold mb-8 text-center">Contact Us</h1>
+
+    <div class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md">
+      <form id="contactForm" class="space-y-4">
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+          <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+          <input type="email" id="email" name="email" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div>
+          <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+        </div>
+        <div>
+          <label for="query" class="block text-sm font-medium text-gray-700">Query</label>
+          <textarea id="query" name="query" rows="4" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">Submit</button>
+      </form>
+      <div id="message" class="mt-4 text-center"></div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="mt-12 bg-white border-t">
+    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <div>
+        <p class="text-sm">© <span id="year"></span> Magic Unit — All rights reserved</p>
+        <p class="text-sm mt-1">
+          Location: 
+          <a id="addressText" href="https://maps.google.com/?q=Andhra+Loyola+College+Vijayawada" target="_blank" class="text-indigo-600 hover:underline">
+            Andhra Loyola College, Vijayawada
+          </a>
+        </p>
+      </div>
+      <div class="flex gap-4 items-center">
+        <a href="https://instagram.com/magic_unit" target="_blank" class="hover:text-indigo-600">Instagram</a>
+        <a href="https://instagram.com/yes-j" target="_blank" class="hover:text-indigo-600">Yes-J</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const formData = new FormData(this);
+      const data = Object.fromEntries(formData);
+
+      try {
+        const response = await fetch('/contact', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(data)
+        });
+        const result = await response.json();
+        document.getElementById('message').textContent = result.message;
+        document.getElementById('message').className = 'mt-4 text-center text-green-600';
+        this.reset();
+      } catch (error) {
+        document.getElementById('message').textContent = 'Error submitting form.';
+        document.getElementById('message').className = 'mt-4 text-center text-red-600';
+      }
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

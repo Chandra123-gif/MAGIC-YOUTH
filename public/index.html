@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magic Youth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-purple-900 via-black to-purple-700 text-white font-sans">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center p-5 bg-black bg-opacity-70 fixed top-0 w-full z-50">
+    <div class="flex items-center">
+      <img src="assets/magic-logo.png" alt="Magic Logo" class="w-14 h-14 mr-3 rounded-full" />
+      <h1 class="text-2xl font-bold">MAGIC YOUTH</h1>
+    </div>
+    <nav>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-purple-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-purple-300">About</a></li>
+        <li><a href="mission.html" class="hover:text-purple-300">Mission</a></li>
+        <li><a href="gallery.html" class="hover:text-purple-300">Gallery</a></li>
+        <li><a href="events.html" class="hover:text-purple-300">Events</a></li>
+        <li><a href="programs.html" class="hover:text-purple-300">Programs</a></li>
+        <li><a href="JoinMagic.html" class="hover:text-purple-300">Join</a></li>
+        <li><a href="contact.html" class="hover:text-purple-300">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN BODY -->
+  <main class="flex flex-col justify-center items-center h-screen text-center px-6">
+    <img src="assets/magic.png" alt="Magic Youth" class="rounded-2xl shadow-lg w-96 mb-6" />
+    <h2 class="text-4xl font-extrabold mb-3">Experience the Taste of Magic</h2>
+    <p class="text-lg max-w-2xl mb-8">
+      Join us and be part of a creative youth movement that changes lifestyles through innovation, events, and passion.
+    </p>
+    <a href="JoinMagic.html" class="bg-purple-600 px-6 py-3 rounded-full hover:bg-purple-500 transition">
+      Join with Magic Youth
+    </a>
+    <a href="JoinMagic.html" target="_blank" class="mt-4 text-pink-400 hover:underline">
+    </a>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-black bg-opacity-60 py-6 text-center">
+    <p class="text-sm">© 2025 Magic Youth | All Rights Reserved</p>
+    <div class="flex justify-center space-x-4 mt-2">
+      <a href="https://www.instagram.com/magicyouth.in/" target="_blank" class="hover:text-pink-400" onclick="openInstagramPopup('magicyouth')">Instagram (Magic)</a>
+      <a href="https://www.instagram.com/yesj.official/" target="_blank" class="hover:text-pink-400" onclick="openInstagramPopup('yesj')">Instagram (Yes-J)</a>
+      <a href="https://maps.google.com/?q=Andhra+Loyola+Institute+of+Engineering+and+Technology" target="_blank" class="hover:text-blue-400">Location</a>
+    </div>
+  </footer>
+
+  <!-- INSTAGRAM POPUP -->
+  <div id="instagramPopup" class="hidden fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center z-50">
+    <div class="bg-white rounded-lg p-6 max-w-sm w-full mx-4 text-center">
+      <h3 id="popupTitle" class="text-xl font-bold mb-4">Follow Us on Instagram</h3>
+      <p id="popupMessage" class="text-gray-700 mb-4">Check out our latest updates and stories!</p>
+      <button onclick="closeInstagramPopup()" class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600">Close</button>
+    </div>
+  </div>
+
+  <script>
+    function openInstagramPopup(account) {
+      const popup = document.getElementById('instagramPopup');
+      const title = document.getElementById('popupTitle');
+      const message = document.getElementById('popupMessage');
+      if (account === 'magicyouth') {
+        title.textContent = 'Follow Magic Youth';
+        message.textContent = 'Join the magic community!';
+      } else if (account === 'yesj') {
+        title.textContent = 'Follow Yes-J';
+        message.textContent = 'Discover more with Yes-J!';
+      }
+      popup.classList.remove('hidden');
+    }
+
+    function closeInstagramPopup() {
+      document.getElementById('instagramPopup').classList.add('hidden');
+    }
+  </script>
+</body>
+</html>
