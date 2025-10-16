@@ -1,15 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join Magic Youth</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Magic Youth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gradient-to-br from-purple-900 via-black to-purple-700 text-white font-sans min-h-screen flex items-center justify-center">
-    <div class="text-center">
-        <h1 class="text-4xl font-bold mb-4">Join Magic Youth</h1>
-        <p class="text-lg mb-8">Fill out the form below to join our community!</p>
-        <iframe src="https://docs.google.com/forms/d/1YkHTySIyerapDZREPq5Xg1Brtp6nZo3rTCd_oaFxJaM/edit?ts=68e7b825&pli=1" width="640" height="800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+<body class="bg-gradient-to-br from-purple-900 via-black to-purple-700 text-white font-sans min-h-screen flex flex-col">
+
+  <!-- MAIN CONTENT -->
+  <div class="text-center flex-grow flex items-center justify-center">
+    <div>
+      <h1 class="text-4xl font-bold mb-4">Join Magic Youth</h1>
+      <p class="text-lg mb-8">Join our community and be part of the magic!</p>
+
+      <!-- JOIN BUTTON -->
+      <button 
+        id="joinButton" 
+        class="bg-pink-600 hover:bg-pink-700 text-white font-semibold px-6 py-3 rounded-full transition duration-300">
+        Join Now
+      </button>
     </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-black bg-opacity-60 py-6 text-center">
+    <p class="text-sm">© 2025 Magic Youth | All Rights Reserved</p>
+    <div class="flex justify-center space-x-4 mt-2">
+      <a href="https://www.instagram.com/magicyouth.in/?hl=en" target="_blank" class="hover:text-pink-400">Instagram (Magic)</a>
+      <a href="https://www.instagram.com/yesj.official/" target="_blank" class="hover:text-pink-400">Instagram (Yes-J)</a>
+      <a href="https://maps.google.com/?q=Andhra+Loyola+Institute+of+Engineering+and+Technology" target="_blank" class="hover:text-blue-400">Location</a>
+    </div>
+  </footer>
+
+  <!-- POPUP MODAL -->
+  <div id="popupModal" class="hidden fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center z-50">
+    <div class="bg-white text-black rounded-2xl p-8 w-80 text-center shadow-lg">
+      <h2 class="text-2xl font-bold mb-4 text-purple-700">Choose Your Group</h2>
+      <p class="mb-6 text-gray-700">Select where you want to join:</p>
+      <div class="flex flex-col space-y-3">
+        <button onclick="window.open('https://www.instagram.com/magicyouth.in/?hl=en', '_blank')" class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-full font-semibold">Magic Youth</button>
+        <button onclick="window.open('https://www.instagram.com/yesj.official/', '_blank')" class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-full font-semibold">Yes-J</button>
+      </div>
+      <button id="closePopup" class="mt-6 text-sm text-gray-500 hover:text-gray-700">Cancel</button>
+    </div>
+  </div>
+
+  <!-- SCRIPT -->
+  <script>
+    const joinButton = document.getElementById("joinButton");
+    const popupModal = document.getElementById("popupModal");
+    const closePopup = document.getElementById("closePopup");
+
+    joinButton.addEventListener("click", () => {
+      popupModal.classList.remove("hidden");
+    });
+
+    closePopup.addEventListener("click", () => {
+      popupModal.classList.add("hidden");
+    });
+  </script>
+
 </body>
+</html>
