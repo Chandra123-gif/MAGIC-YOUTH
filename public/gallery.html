@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery - Magic Youth</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-purple-900 via-black to-purple-700 text-white font-sans min-h-screen flex flex-col">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center p-5 bg-black bg-opacity-70 fixed top-0 w-full z-50">
+    <div class="flex items-center">
+      <img src="assets/magic.png" alt="Magic Logo" class="w-14 h-14 mr-3 rounded-full" />
+      <h1 class="text-2xl font-bold">MAGIC YOUTH</h1>
+    </div>
+    <nav>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-purple-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-purple-300">About</a></li>
+        <li><a href="mission.html" class="hover:text-purple-300">Mission</a></li>
+        <li><a href="gallery.html" class="text-purple-300 font-semibold">Gallery</a></li>
+        <li><a href="magic-leads.html" class="hover:text-purple-300">Magic Leaders</a></li>
+        <li><a href="alc-leads.html" class="hover:text-purple-300">ALC Leaders</a></li>
+        <li><a href="events.html" class="hover:text-purple-300">Events</a></li>
+        <li><a href="programs.html" class="hover:text-purple-300">Programs</a></li>
+        <li><a href="JoinMagic.html" class="hover:text-purple-300">Join</a></li>
+        <li><a href="contact.html" class="hover:text-purple-300">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN BODY -->
+  <main class="pt-32 px-6 pb-6">
+
+    <h2 class="text-4xl font-extrabold text-center mb-10">Gallery</h2>
+
+    <!-- AUTO-SLIDING CAROUSEL GRID -->
+    <div class="relative w-full max-w-6xl mx-auto overflow-hidden rounded-2xl shadow-xl">
+      <div id="carousel" class="flex transition-transform duration-700">
+
+        <img src="assets/Gallery/img1.jpg" onclick="openGallery(0)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img2.jpg" onclick="openGallery(1)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img3.jpg" onclick="openGallery(2)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img4.jpg" onclick="openGallery(3)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img5.jpg" onclick="openGallery(4)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img6.jpg" onclick="openGallery(5)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img7.jpg" onclick="openGallery(6)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img8.jpg" onclick="openGallery(7)" class="w-full h-72 object-cover cursor-pointer" />
+        <img src="assets/Gallery/img9.jpg" onclick="openGallery(8)" class="w-full h-72 object-cover cursor-pointer" />
+
+      </div>
+    </div>
+
+  </main>
+
+  <!-- PREMIUM FOOTER -->
+  <footer class="bg-white text-gray-800 mt-20 border-t">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Logo + Description -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="assets/magic.png" class="w-12 h-12 rounded-full" />
+          <h3 class="text-xl font-semibold text-purple-700">MAGIC YOUTH</h3>
+        </div>
+        <p class="text-sm text-gray-600">
+          A youth community built on creativity, kindness, service, leadership, and culture.
+        </p>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-lg font-semibold text-purple-700 mb-3">Contact</h3>
+
+        <a href="mailto:magicyouth@gmail.com" class="block text-gray-600 hover:text-purple-700 text-sm mb-2">
+          ✉ magicyouth@gmail.com
+        </a>
+
+        <a href="https://maps.google.com/?q=Andhra+Loyola+Institute+of+Engineering+and+Technology"
+          target="_blank" class="block text-gray-600 hover:text-purple-700 text-sm">
+          📍 Andhra Loyola Institute of Engineering & Technology
+        </a>
+      </div>
+
+      <!-- Social -->
+      <div>
+        <h3 class="text-lg font-semibold text-purple-700 mb-3">Follow Us</h3>
+        <div class="flex gap-4">
+
+          <a href="https://instagram.com/magicyouth.in" target="_blank"
+            class="w-10 h-10 flex items-center justify-center rounded-full border hover:bg-purple-100">
+            <img src="assets/icons/instagram.png" class="w-6" />
+          </a>
+
+          <span onclick="openInstaPopup()" 
+            class="w-10 h-10 flex items-center justify-center rounded-full border hover:bg-purple-100 cursor-pointer">
+            <img src="assets/icons/instagram.png" class="w-6" />
+          </span>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t py-4 bg-white">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between text-sm text-gray-600">
+        <p>© 2025 Magic Youth. All rights reserved.</p>
+        <p>Developed by <span class="font-semibold">CHANDRASEKHAR UPPU – MAGIC PROCURATOR</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- YES-J POPUP -->
+  <div id="instaPopup"
+       class="hidden fixed inset-0 bg-black/80 backdrop-blur-md flex items-center justify-center z-50">
+    <div class="bg-black p-4 rounded-xl relative w-[90%] max-w-2xl">
+      <button onclick="closeInstaPopup()" class="absolute -top-10 right-0 text-white text-4xl">✕</button>
+
+      <iframe src="https://www.instagram.com/yesj.official/embed"
+              class="w-full h-[600px] rounded-xl" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <script>
+    function openInstaPopup() {
+      document.getElementById("instaPopup").classList.remove("hidden");
+    }
+    function closeInstaPopup() {
+      document.getElementById("instaPopup").classList.add("hidden");
+    }
+  </script>
+
+
+  <!-- ADVANCED LIGHTBOX -->
+  <div id="lightbox" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex flex-col items-center justify-center z-50">
+
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-4xl hover:text-gray-400">✕</button>
+
+    <img id="lightboxImage" class="max-h-[75vh] rounded-2xl shadow-2xl transition-all duration-300 select-none" />
+
+    <p id="caption" class="text-gray-300 mt-4 text-lg"></p>
+
+    <button id="prevBtn" class="absolute left-4 text-white text-5xl font-bold hover:text-gray-400">‹</button>
+    <button id="nextBtn" class="absolute right-4 text-white text-5xl font-bold hover:text-gray-400">›</button>
+
+    <div id="thumbnails" class="flex gap-3 mt-6 overflow-x-auto w-full px-6 py-3"></div>
+  </div>
+
+
+
+  <!-- SCRIPT -->
+  <script>
+    /* =============================
+       AUTO-SLIDING CAROUSEL (GRID)
+    ==============================*/
+    let slideIndex = 0;
+    const totalSlides = 9;
+
+    setInterval(() => {
+      slideIndex = (slideIndex + 1) % totalSlides;
+      document.getElementById("carousel").style.transform =
+        `translateX(-${slideIndex * 100}%)`;
+    }, 2800);
+
+
+
+    /* =============================
+        LIGHTBOX SLIDESHOW
+    ==============================*/
+
+    const galleryImages = [
+      { src: "assets/Gallery/img1.jpg", caption: "Image 1" },
+      { src: "assets/Gallery/img2.jpg", caption: "Image 2" },
+      { src: "assets/Gallery/img3.jpg", caption: "Image 3" },
+      { src: "assets/Gallery/img4.jpg", caption: "Image 4" },
+      { src: "assets/Gallery/img5.jpg", caption: "Image 5" },
+      { src: "assets/Gallery/img6.jpg", caption: "Image 6" },
+      { src: "assets/Gallery/img7.jpg", caption: "Image 7" },
+      { src: "assets/Gallery/img8.jpg", caption: "Image 8" },
+      { src: "assets/Gallery/img9.jpg", caption: "Image 9" }
+    ];
+
+    let currentIndex = 0;
+    let autoSlideInterval = null;
+
+    function openGallery(index) {
+      currentIndex = index;
+      generateThumbnails();
+      showImage();
+      document.getElementById("lightbox").classList.remove("hidden");
+      startAutoSlide();
+    }
+
+    function generateThumbnails() {
+      const container = document.getElementById("thumbnails");
+      container.innerHTML = "";
+
+      galleryImages.forEach((imgObj, i) => {
+        const thumb = document.createElement("img");
+        thumb.src = imgObj.src;
+        thumb.className =
+          "h-16 w-24 object-cover rounded-lg cursor-pointer opacity-70 hover:opacity-100 transition";
+        thumb.onclick = () => {
+          currentIndex = i;
+          showImage();
+          stopAutoSlide();
+        };
+        container.appendChild(thumb);
+      });
+    }
+
+    function showImage() {
+      document.getElementById("lightboxImage").src =
+        galleryImages[currentIndex].src;
+      document.getElementById("caption").textContent =
+        galleryImages[currentIndex].caption;
+      highlightThumb();
+    }
+
+    function highlightThumb() {
+      const thumbs = document.querySelectorAll("#thumbnails img");
+      thumbs.forEach((img, i) => {
+        img.style.border = i === currentIndex ? "3px solid #a855f7" : "none";
+        img.style.opacity = i === currentIndex ? "1" : "0.7";
+      });
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % galleryImages.length;
+      showImage();
+    }
+
+    function prevImage() {
+      currentIndex =
+        (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+      showImage();
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.add("hidden");
+      stopAutoSlide();
+    }
+
+    function startAutoSlide() {
+      stopAutoSlide();
+      autoSlideInterval = setInterval(nextImage, 3500);
+    }
+
+    function stopAutoSlide() {
+      if (autoSlideInterval) clearInterval(autoSlideInterval);
+    }
+
+    document.getElementById("nextBtn").onclick = () => {
+      nextImage();
+      stopAutoSlide();
+    };
+    document.getElementById("prevBtn").onclick = () => {
+      prevImage();
+      stopAutoSlide();
+    };
+
+    // Keyboard Support
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") {
+        nextImage();
+        stopAutoSlide();
+      }
+      if (e.key === "ArrowLeft") {
+        prevImage();
+        stopAutoSlide();
+      }
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    // Swipe Support
+    let startX = 0;
+    document
+      .getElementById("lightbox")
+      .addEventListener("touchstart", (e) => {
+        startX = e.touches[0].clientX;
+      });
+
+    document.getElementById("lightbox").addEventListener("touchend", (e) => {
+      let endX = e.changedTouches[0].clientX;
+      if (startX - endX > 50) nextImage();
+      if (endX - startX > 50) prevImage();
+      stopAutoSlide();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,149 +1,340 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Magic Unit — Events</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events | Magic Youth</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="bg-gray-50 text-gray-900 min-h-screen flex flex-col">
+
+<body class="bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-700 text-white font-sans min-h-screen flex flex-col">
 
   <!-- HEADER -->
-  <header class="bg-white shadow">
-    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="assets/magic.png" alt="Magic Logo" class="h-12" />
-        <span class="font-semibold text-lg">Magic Unit</span>
-      </a>
-      <nav class="hidden md:flex gap-6 items-center">
-        <a href="index.html" class="hover:text-indigo-600">Home</a>
-        <a href="about.html" class="hover:text-indigo-600">About</a>
-        <a href="mission.html" class="hover:text-indigo-600">Mission</a>
-        <a href="gallery.html" class="hover:text-indigo-600">Gallery</a>
-        <a href="events.html" class="text-indigo-600 font-semibold">Events</a>
-        <a href="programs.html" class="hover:text-indigo-600">Programs</a>
-        <a href="contact.html" class="hover:text-indigo-600">Contact</a>
-        <a href="JoinMagic.html" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">Join</a>
-      </nav>
+  <header class="flex justify-between items-center p-5 bg-black bg-opacity-70 fixed top-0 w-full z-50">
+    <div class="flex items-center">
+      <img src="assets/magic.png" alt="Magic Logo" class="w-14 h-14 mr-3 rounded-full" />
+      <h1 class="text-2xl font-bold">MAGIC YOUTH</h1>
     </div>
+    <nav>
+      <ul class="flex space-x-6">
+        <li><a href="index.html" class="hover:text-purple-300">Home</a></li>
+        <li><a href="about.html" class="hover:text-purple-300">About</a></li>
+        <li><a href="mission.html" class="hover:text-purple-300">Mission</a></li>
+        <li><a href="gallery.html" class="hover:text-purple-300">Gallery</a></li>
+        <li><a href="magic-leads.html" class="hover:text-purple-300">Magic Leaders</a></li>
+        <li><a href="alc-leads.html" class="hover:text-purple-300">ALC Leaders</a></li>
+        <li><a href="events.html" class="text-purple-300 font-semibold">Events</a></li>
+        <li><a href="programs.html" class="hover:text-purple-300">Programs</a></li>
+        <li><a href="contact.html" class="hover:text-purple-300">Contact</a></li>
+        <li><a href="JoinMagic.html" class="hover:text-purple-300">Join</a></li>
+      </ul>
+    </nav>
   </header>
 
   <!-- MAIN CONTENT -->
-  <main class="max-w-6xl mx-auto px-4 py-10 flex-grow">
-    <h1 class="text-3xl font-bold mb-8 text-center">Our Events</h1>
+  <main class="pt-32 pb-16 px-8 flex-grow">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-6xl font-extrabold text-center mb-6 bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 bg-clip-text text-transparent">
+        Our Magical Events
+      </h2>
+      <p class="text-xl text-center mb-16 text-gray-300 max-w-3xl mx-auto">
+        Experience the magic through unforgettable events that bring creativity, awareness & celebration.
+      </p>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <!-- EVENTS -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
 
-      <!-- Event 1: Chess Tournament -->
-      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 hover:shadow-2xl transform transition duration-300">
-        <img src="assets/Events/Chess/img1.jpg" alt="Chess Event" class="h-48 w-full object-cover">
-        <div class="p-4">
-          <h2 class="text-xl font-semibold mb-2">Chess Tournament</h2>
-          <p class="text-gray-600 text-sm">
-            A battle of strategy and focus! Our Chess event brought together sharp minds and friendly competition. Students showcased brilliant tactics and teamwork throughout the matches.
-          </p>
-          <button onclick="openGallery('chess')" class="mt-3 text-indigo-600 font-medium hover:underline">View Photos</button>
+        <!-- EVENT 1 -->
+        <div class="group bg-black bg-opacity-40 backdrop-blur-sm rounded-3xl overflow-hidden hover:scale-105 transition duration-500 border border-purple-500/20 hover:border-purple-400/50">
+          <div class="relative">
+            <img src="assets/Events/Chess/img1.jpg" class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60"></div>
+            <span class="absolute bottom-4 left-4 bg-purple-600 px-3 py-1 rounded-full">Strategy</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-purple-300">Chess Tournament</h3>
+            <p class="text-gray-300 text-sm mt-3">
+              A battle of strategy and focus! Students showcased exceptional gameplay and tactical brilliance.
+            </p>
+            <button onclick="openGallery('chess')" class="mt-4 px-4 py-2 bg-purple-600 hover:bg-purple-700 rounded-xl">
+              View Gallery
+            </button>
+          </div>
         </div>
-      </div>
 
-      <!-- Event 2: French Impression -->
-      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 hover:shadow-2xl transform transition duration-300">
-        <img src="assets/Events/French Impression/img1.jpg" alt="French Impression Event" class="h-48 w-full object-cover">
-        <div class="p-4">
-          <h2 class="text-xl font-semibold mb-2">French Impression</h2>
-          <p class="text-gray-600 text-sm">
-            An artistic event inspired by French Impressionism, showcasing creativity and cultural appreciation through various performances and displays.
-          </p>
-          <button onclick="openGallery('frenchimpression')" class="mt-3 text-indigo-600 font-medium hover:underline">View Photos</button>
+        <!-- EVENT 2 -->
+        <div class="group bg-black bg-opacity-40 backdrop-blur-sm rounded-3xl overflow-hidden hover:scale-105 transition duration-500 border border-pink-500/20 hover:border-pink-400/50">
+          <div class="relative">
+            <img src="assets/Events/French Impression/img1.jpg" class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60"></div>
+            <span class="absolute bottom-4 left-4 bg-pink-600 px-3 py-1 rounded-full">Artistic</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-pink-300">French Impression</h3>
+            <p class="text-gray-300 text-sm mt-3">
+              An artistic event showcasing creativity through French Impressionism-inspired performances.
+            </p>
+            <button onclick="openGallery('frenchimpression')" class="mt-4 px-4 py-2 bg-pink-600 hover:bg-pink-700 rounded-xl">
+              View Gallery
+            </button>
+          </div>
         </div>
-      </div>
 
-      <!-- Event 3: French Impressions — Suicide Awareness -->
-      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 hover:shadow-2xl transform transition duration-300">
-        <img src="assets/Events/Sucide/img1.heic" alt="French Impressions Suicide Awareness" class="h-48 w-full object-cover">
-        <div class="p-4">
-          <h2 class="text-xl font-semibold mb-2">French Impressions — Suicide Awareness</h2>
-          <p class="text-gray-600 text-sm">
-            A heartfelt campaign highlighting mental health awareness through creative expression, performances, and emotional stories under the theme "French Impressions".
-          </p>
-          <button onclick="openGallery('sucide')" class="mt-3 text-indigo-600 font-medium hover:underline">View Photos</button>
+        <!-- EVENT 3 -->
+        <div class="group bg-black bg-opacity-40 backdrop-blur-sm rounded-3xl overflow-hidden hover:scale-105 transition duration-500 border border-indigo-500/20 hover:border-indigo-400/50">
+          <div class="relative">
+            <img src="assets/Events/Sucide/img1.heic" class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60"></div>
+            <span class="absolute bottom-4 left-4 bg-indigo-600 px-3 py-1 rounded-full">Awareness</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-indigo-300">Suicide Prevention Program</h3>
+            <p class="text-gray-300 text-sm mt-3">
+              A powerful awareness event focused on mental health, support & emotional expression.
+            </p>
+            <button onclick="openGallery('sucide')" class="mt-4 px-4 py-2 bg-indigo-600 hover:bg-indigo-700 rounded-xl">
+              View Gallery
+            </button>
+          </div>
         </div>
-      </div>
 
-      <!-- Event 4: Teachers’ Day -->
-      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 hover:shadow-2xl transform transition duration-300">
-        <img src="assets/Events/teachersday/img1.jpg" alt="Teachers Day" class="h-48 w-full object-cover">
-        <div class="p-4">
-          <h2 class="text-xl font-semibold mb-2">Teachers’ Day Celebration</h2>
-          <p class="text-gray-600 text-sm">
-            A day of gratitude! Magic Unit celebrated Teachers’ Day with games, speeches, and heartfelt performances, honoring the mentors who inspire and guide us every day.
-          </p>
-          <button onclick="openGallery('teachersday')" class="mt-3 text-indigo-600 font-medium hover:underline">View Photos</button>
+        <!-- EVENT 4 -->
+        <div class="group bg-black bg-opacity-40 backdrop-blur-sm rounded-3xl overflow-hidden hover:scale-105 transition duration-500 border border-green-500/20 hover:border-green-400/50">
+          <div class="relative">
+            <img src="assets/Events/teachersday/img1.jpg" class="w-full h-56 object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/60"></div>
+            <span class="absolute bottom-4 left-4 bg-green-600 px-3 py-1 rounded-full">Celebration</span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl font-bold text-green-300">Teachers' Day Celebration</h3>
+            <p class="text-gray-300 text-sm mt-3">
+              A heartfelt celebration dedicated to honoring our beloved teachers.
+            </p>
+            <button onclick="openGallery('teachersday')" class="mt-4 px-4 py-2 bg-green-600 hover:bg-green-700 rounded-xl">
+              View Gallery
+            </button>
+          </div>
         </div>
-      </div>
 
+      </div>
     </div>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="mt-12 bg-white border-t">
-    <div class="max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4">
-      <div>
-        <p class="text-sm">© <span id="year"></span> Magic Unit — All rights reserved</p>
-        <p class="text-sm mt-1">
-          Location: 
-          <a id="addressText" href="https://maps.google.com/?q=Andhra+Loyola+College+Vijayawada" target="_blank" class="text-indigo-600 hover:underline">
-            Andhra Loyola College, Vijayawada
-          </a>
-        </p>
-      </div>
-      <div class="flex gap-4 items-center">
-        <a href="https://www.instagram.com/magicyouth.in/?hl=en" target="_blank" class="hover:text-indigo-600">Instagram</a>
-        <a href="https://www.instagram.com/yesj.official/" target="_blank" class="hover:text-indigo-600">Yes-J</a>
-      </div>
-    </div>
-  </footer>
+  <!-- ADVANCED LIGHTBOX -->
+  <div id="lightbox" class="hidden fixed inset-0 bg-black/90 backdrop-blur-sm flex flex-col items-center justify-center z-50">
 
-  <!-- LIGHTBOX -->
-  <div id="lightbox" class="hidden fixed inset-0 bg-black/80 flex items-center justify-center z-50 transition-opacity duration-300 opacity-0">
-    <div class="relative max-w-4xl w-full px-4">
-      <button onclick="closeLightbox()" class="absolute top-2 right-2 text-white text-2xl">✕</button>
-      <div id="lightboxGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-h-[80vh] overflow-y-auto"></div>
-    </div>
+    <!-- Close -->
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-4xl hover:text-gray-400">✕</button>
+
+    <!-- Image -->
+    <img id="lightboxImage" class="max-h-[75vh] rounded-2xl shadow-2xl transition-all duration-300" />
+
+    <!-- Caption -->
+    <p id="caption" class="text-gray-300 mt-4 text-lg"></p>
+
+    <!-- Prev -->
+    <button id="prevBtn" class="absolute left-4 text-white text-5xl font-bold hover:text-gray-400">‹</button>
+
+    <!-- Next -->
+    <button id="nextBtn" class="absolute right-4 text-white text-5xl font-bold hover:text-gray-400">›</button>
+
+    <!-- Thumbnails -->
+    <div id="thumbnails" class="flex gap-3 mt-6 overflow-x-auto w-full px-6 py-3"></div>
   </div>
 
   <!-- SCRIPT -->
   <script>
     const galleries = {
-      chess: ["assets/Events/Chess/img1.jpg", "assets/Events/Chess/img2.jpg", "assets/Events/Chess/img3.jpg"],
-      frenchimpression: ["assets/Events/French Impression/img1.jpg", "assets/Events/French Impression/img2.jpg", "assets/Events/French Impression/img3.jpg", "assets/Events/French Impression/img4.jpg"],
-      sucide: ["assets/Events/Sucide/img1.heic", "assets/Events/Sucide/img2.heic", "assets/Events/Sucide/img3.jpg", "assets/Events/Sucide/img4.jpg", "assets/Events/Sucide/img5.jpg"],
-      teachersday: ["assets/Events/teachersday/img1.jpg", "assets/Events/teachersday/img2.jpg", "assets/Events/teachersday/img3.jpg", "assets/Events/teachersday/img4.jpg"]
+      chess: [
+        { src: "assets/Events/Chess/img1.jpg", caption: "Round 1 – Opening Moves" },
+        { src: "assets/Events/Chess/img2.jpg", caption: "Semi-Final Match" },
+        { src: "assets/Events/Chess/img3.jpg", caption: "Final Round Winner" }
+      ],
+      frenchimpression: [
+        { src: "assets/Events/French Impression/img1.jpg", caption: "Art Display – Part 1" },
+        { src: "assets/Events/French Impression/img2.jpg", caption: "Live Performance" },
+        { src: "assets/Events/French Impression/img3.jpg", caption: "Creative Showcase" },
+        { src: "assets/Events/French Impression/img4.jpg", caption: "Group Exhibition" }
+      ],
+      sucide: [
+        { src: "assets/Events/Sucide/img1.heic", caption: "Awareness Walk" },
+        { src: "assets/Events/Sucide/img2.heic", caption: "Stage Performance" },
+        { src: "assets/Events/Sucide/img3.jpg", caption: "Support Circle" },
+        { src: "assets/Events/Sucide/img4.jpg", caption: "Group Activity" },
+        { src: "assets/Events/Sucide/img5.jpg", caption: "Closing Ceremony" }
+      ],
+      teachersday: [
+        { src: "assets/Events/teachersday/img1.jpg", caption: "Teacher Felicitation" },
+        { src: "assets/Events/teachersday/img2.jpg", caption: "Dance Performance" },
+        { src: "assets/Events/teachersday/img3.jpg", caption: "Fun Games" },
+        { src: "assets/Events/teachersday/img4.jpg", caption: "Group Celebration" }
+      ]
     };
 
-    function openGallery(eventKey) {
-      const gallery = galleries[eventKey];
-      const grid = document.getElementById('lightboxGrid');
-      grid.innerHTML = '';
-      gallery.forEach(imgSrc => {
-        const img = document.createElement('img');
-        img.src = imgSrc;
-        img.alt = 'Event Photo';
-        img.className = 'rounded-lg cursor-pointer hover:scale-105 transition-transform';
-        grid.appendChild(img);
+    let currentGallery = [];
+    let currentIndex = 0;
+    let autoSlideInterval = null;
+
+    function openGallery(key) {
+      currentGallery = galleries[key];
+      currentIndex = 0;
+      generateThumbnails();
+      showImage();
+
+      document.getElementById("lightbox").classList.remove("hidden");
+      startAutoSlide();
+    }
+
+    function generateThumbnails() {
+      const container = document.getElementById("thumbnails");
+      container.innerHTML = "";
+
+      currentGallery.forEach((item, i) => {
+        const t = document.createElement("img");
+        t.src = item.src;
+        t.className = "h-16 w-24 object-cover rounded-lg cursor-pointer opacity-70 hover:opacity-100 transition";
+        t.onclick = () => { currentIndex = i; showImage(); stopAutoSlide(); };
+        container.appendChild(t);
       });
-      const lb = document.getElementById('lightbox');
-      lb.classList.remove('hidden');
-      setTimeout(() => lb.classList.add('opacity-100'), 10);
+    }
+
+    function showImage() {
+      document.getElementById("lightboxImage").src = currentGallery[currentIndex].src;
+      document.getElementById("caption").textContent = currentGallery[currentIndex].caption;
+      highlightThumb();
+    }
+
+    function highlightThumb() {
+      const thumbs = document.querySelectorAll("#thumbnails img");
+      thumbs.forEach((t, i) => {
+        t.style.border = i === currentIndex ? "3px solid #a855f7" : "none";
+        t.style.opacity = i === currentIndex ? "1" : "0.7";
+      });
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % currentGallery.length;
+      showImage();
+    }
+    function prevImage() {
+      currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+      showImage();
     }
 
     function closeLightbox() {
-      const lb = document.getElementById('lightbox');
-      lb.classList.remove('opacity-100');
-      setTimeout(() => lb.classList.add('hidden'), 200);
+      document.getElementById("lightbox").classList.add("hidden");
+      stopAutoSlide();
     }
 
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Auto Slide
+    function startAutoSlide() {
+      stopAutoSlide();
+      autoSlideInterval = setInterval(nextImage, 4000);
+    }
+    function stopAutoSlide() {
+      if (autoSlideInterval) clearInterval(autoSlideInterval);
+    }
+
+    // Button Events
+    document.getElementById("nextBtn").onclick = () => { nextImage(); stopAutoSlide(); };
+    document.getElementById("prevBtn").onclick = () => { prevImage(); stopAutoSlide(); };
+
+    // Keyboard Support
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowRight") { nextImage(); stopAutoSlide(); }
+      if (e.key === "ArrowLeft") { prevImage(); stopAutoSlide(); }
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    // Swipe Support
+    let startX = 0;
+    document.getElementById("lightbox").addEventListener("touchstart", (e) => {
+      startX = e.touches[0].clientX;
+    });
+    document.getElementById("lightbox").addEventListener("touchend", (e) => {
+      let endX = e.changedTouches[0].clientX;
+      if (startX - endX > 50) nextImage();
+      if (endX - startX > 50) prevImage();
+      stopAutoSlide();
+    });
   </script>
+
+  <!-- PREMIUM FOOTER -->
+  <footer class="bg-white text-gray-800 mt-20 border-t">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Logo + Description -->
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="assets/magic.png" class="w-12 h-12 rounded-full" />
+          <h3 class="text-xl font-semibold text-purple-700">MAGIC YOUTH</h3>
+        </div>
+        <p class="text-sm text-gray-600">
+          A youth community built on creativity, kindness, service, leadership, and culture.
+        </p>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h3 class="text-lg font-semibold text-purple-700 mb-3">Contact</h3>
+
+        <a href="mailto:magicyouth@gmail.com" class="block text-gray-600 hover:text-purple-700 text-sm mb-2">
+          ✉ magicyouth@gmail.com
+        </a>
+
+        <a href="https://maps.google.com/?q=Andhra+Loyola+Institute+of+Engineering+and+Technology"
+          target="_blank" class="block text-gray-600 hover:text-purple-700 text-sm">
+          📍 Andhra Loyola Institute of Engineering & Technology
+        </a>
+      </div>
+
+      <!-- Social -->
+      <div>
+        <h3 class="text-lg font-semibold text-purple-700 mb-3">Follow Us</h3>
+        <div class="flex gap-4">
+
+          <a href="https://instagram.com/magicyouth.in" target="_blank"
+            class="w-10 h-10 flex items-center justify-center rounded-full border hover:bg-purple-100">
+            <img src="assets/icons/instagram.png" class="w-6" />
+          </a>
+
+          <span onclick="openInstaPopup()" 
+            class="w-10 h-10 flex items-center justify-center rounded-full border hover:bg-purple-100 cursor-pointer">
+            <img src="assets/icons/instagram.png" class="w-6" />
+          </span>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t py-4 bg-white">
+      <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between text-sm text-gray-600">
+        <p>© 2025 Magic Youth. All rights reserved.</p>
+        <p>Developed by <span class="font-semibold">CHANDRASEKHAR UPPU – MAGIC PROCURATOR</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- YES-J POPUP -->
+  <div id="instaPopup"
+       class="hidden fixed inset-0 bg-black/80 backdrop-blur-md flex items-center justify-center z-50">
+    <div class="bg-black p-4 rounded-xl relative w-[90%] max-w-2xl">
+      <button onclick="closeInstaPopup()" class="absolute -top-10 right-0 text-white text-4xl">✕</button>
+
+      <iframe src="https://www.instagram.com/yesj.official/embed"
+              class="w-full h-[600px] rounded-xl" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <script>
+    function openInstaPopup() {
+      document.getElementById("instaPopup").classList.remove("hidden");
+    }
+    function closeInstaPopup() {
+      document.getElementById("instaPopup").classList.add("hidden");
+    }
+  </script>
+
 </body>
 </html>
